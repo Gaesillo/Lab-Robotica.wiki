@@ -54,8 +54,8 @@ Como se indica en el diagrama:
 Adicionalmente se replicó sin éxito un circuito similar, simulando lectura análoga en los pines digitales. ([Link](https://github.com/Gaesillo/Lab-Robotica/blob/master/Laboratorio%202/Codigos/LecturaAnalogaFallida/LecturaAnalogaFallida.ino)).
 ## Conclusiones y análisis de resultados
 Puesto que todos los códigos utilizados fueron solo ligeras modificaciones de código existente, todos funcionaron de manera adecuada. Sin embargo, deben indicarse varios alcances y errores, especialmente sobre los circuitos LED:
-* Al seleccionar una resistencia aleatoria en vez de la adecuada, la corriente sobre el LED estaba fuera de rango (970 mA vs. 20 mA).
-* La corriente limitada de salida del pin de Arduino también se encontraba fuera de rango de los valores máximos absolutos recomendados para los diferentes pines del equipo (corriente máxima recomendada por pin de 40 mA).
+* Al seleccionar una resistencia aleatoria en vez de la adecuada, la corriente sobre el LED estaba fuera de rango (**970 mA vs. 20 mA**).
+* La corriente limitada de salida del pin de Arduino también se encontraba fuera de rango de los valores máximos absolutos recomendados para los diferentes pines del equipo (**corriente máxima recomendada** por pin digital de **40 mA**).
 * La corriente solicitada por el sistema supera la salida de corriente de un puerto USB estándar utilizado para energizar el Arduino (500 mA máximo para puertos USB con conexión a datos).
 Todos estos errores podrían haber causado una falla de cualquiera de los tres componentes por manejo inadecuado de las intensidades de corriente. Sin embargo, esto no ocurrió.
 
