@@ -19,9 +19,9 @@ Se utilizaron los siguientes códigos para la experimentación:
 
 ### Calculo de potencia del LED
 Para determinar la potencia del LED y resistencia utilizados, deben asumirse ciertos parámetros no entregados:
-* El LED es de color rojo, por tanto, se puede asumir que este posee una caída de voltaje de entre 1,8 y 2,0 V. Se asumirá que esta es 1,8V para este caso.
-* La resistencia entregada se selecciono de forma aleatoria, se identificó por el código de color de bandas (Naranjo; Naranjo; Dorado; Dorado) que esta tiene una magnitud de 3,3 Ohm.
-* El PIN utilizado por el Arduino entrega un voltaje constante de 5V.
+* El **LED** es de color rojo, por tanto, se puede asumir que este posee una **caída de voltaje** de entre 1,8 y 2,0 V. Se asumirá que esta es **1,8V** para este caso.
+* La **resistencia** entregada se selecciono de forma **aleatoria**, se identificó por el código de color de bandas (Naranjo; Naranjo; Dorado; Dorado) que esta tiene una magnitud de **3,3 Ohm**.
+* El **PIN** utilizado por el **Arduino** entrega un voltaje constante de **5V**.
 
 Luego, al ser un circuito en serie el voltaje se distribuye, por tanto, en la resistencia el voltaje será de 5-1,8 = **3,2V**. El LED mantendrá su voltaje de **1,8V** por caída.
 
