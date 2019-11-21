@@ -14,6 +14,8 @@ Utilizando el Pin 2 del Arduino se controlará el encendido y apagado del motor 
 
 ![](https://github.com/Gaesillo/Lab-Robotica/blob/master/Laboratorio%203/Diagramas/Diagrama-tinkercad.png)
 
+![](https://github.com/Gaesillo/Lab-Robotica/blob/master/Laboratorio%203/Diagramas/Foto.jpg)
+
 Para ello se desarrollaron dos programas:
 * [Original](https://github.com/Gaesillo/Lab-Robotica/blob/master/Laboratorio%203/Codigos/Original/Original.ino): en el cual se enciende y apaga el motor por intervalos de tiempo fijos previamente determinados.
 * [Modificado](https://github.com/Gaesillo/Lab-Robotica/blob/master/Laboratorio%203/Codigos/Modificado/Modificado.ino): mejora del código anterior, tras sugerencias del profesor. En este caso, el Arduino responde a entradas ingresadas por el usuario en el monitor Serie para encender o apagar el motor.
